@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciar sesión | PULSE</title>
+<meta name="description" content="Accede a tu cuenta PULSE.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Iniciar sesión | PULSE">
+<meta property="og:description" content="Accede a tu cuenta PULSE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar" aria-label="Principal">
+<a href="index.html" class="logo">PULSE</a>
+<ul class="nav-links"><li><a href="index.html">Inicio</a></li><li><a href="hombre.html">Hombre</a></li><li><a href="mujer.html">Mujer</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+<a href="cesta.html" class="cart">Cesta <span id="cart-count" class="cart-count" hidden>0</span></a>
+</nav>
+<main class="auth">
+<div class="auth-card">
+<h1>Iniciar sesión</h1>
+<p class="auth-sub">Accede a tu cuenta PULSE.</p>
+<form class="auth-form" data-modo="login" novalidate>
+<label for="email">Correo electrónico</label>
+<input id="email" name="email" type="email" autocomplete="email" required>
+<label for="password">Contraseña</label>
+<input id="password" name="password" type="password" autocomplete="current-password" minlength="8" required>
+
+<button type="submit" class="auth-btn">Entrar</button>
+<p class="auth-error" id="auth-error" role="alert" hidden></p>
+<p class="auth-ok" id="auth-ok" role="status" hidden></p>
+</form>
+<p class="auth-alt">¿Aún no tienes cuenta? <a href="registro.html">Crear cuenta</a></p>
+</div>
+</main>
+<footer class="footer"><div class="footer-inner">
+<div class="footer-brand"><a href="index.html" class="logo">PULSE</a><p>Donde nace el rendimiento.</p></div>
+<div class="footer-cols">
+<div class="footer-col"><h4>Tienda</h4><a href="hombre.html">Hombre</a><a href="mujer.html">Mujer</a><a href="camisetas.html">Camisetas</a><a href="mallas.html">Mallas</a><a href="pantalones.html">Pantalones</a></div>
+<div class="footer-col"><h4>Ayuda</h4><a href="contacto.html">Contacto</a><a href="condiciones.html">Condiciones y devoluciones</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="aviso-legal.html">Aviso legal</a></div>
+</div></div><p class="footer-copy">© 2026 PULSE. Todos los derechos reservados.</p></footer>
+<script src="carrito.js"></script>
+<script type="module" src="auth.js"></script>
+<script type="module" src="sesion.js"></script>
+</body>
+</html>

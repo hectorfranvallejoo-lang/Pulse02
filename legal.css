@@ -1,0 +1,25 @@
+/* Extra de PULSE: páginas legales y consentimiento de newsletter (usa las variables de style.css) */
+.legal{max-width:760px;margin:0 auto;padding:56px 6% 0;text-align:left}
+.legal h1{margin:0 0 8px;text-align:left;font-size:clamp(30px,5vw,44px)}
+.legal h2{margin:40px 0 10px;text-align:left;font-size:20px;letter-spacing:-.3px}
+.legal p,.legal li{max-width:68ch;margin:0 0 12px;text-align:left;font-size:15px;line-height:1.75;color:var(--mute)}
+.legal ul{padding-left:20px;margin:0 0 12px}
+.legal a{color:#fff;text-decoration:underline}
+.legal .upd{font-size:13px}
+.legal .ph{background:rgba(255,255,255,.08);border:1px dashed var(--mute);padding:0 4px;border-radius:3px;color:#fff}
+.legal table{display:block;overflow-x:auto;width:100%;margin:0 0 16px;border-collapse:collapse;font-size:14px}
+.legal th,.legal td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top;color:var(--mute)}
+.legal th{color:#fff;font-weight:600}
+.newsletter .newsletter-consent{display:flex;gap:10px;align-items:flex-start;max-width:600px;margin:16px auto 0;text-align:left;font-size:13px;line-height:1.5;color:var(--mute);cursor:pointer}
+.newsletter .newsletter-consent input{margin-top:3px;accent-color:#fff;flex:none}
+.newsletter .newsletter-consent a{color:#fff;text-decoration:underline}
+.newsletter .newsletter-msg{min-height:20px;max-width:600px;margin:14px auto 0;font-size:14px;color:#fff}
+
+/* Productos no disponibles */
+.producto-card .pc-img{position:relative}
+.producto-card.no-disponible .pc-img img{opacity:.4;filter:grayscale(1)}
+.producto-card.no-disponible .precio{color:var(--mute)}
+.badge-nd{position:absolute;top:12px;left:12px;z-index:2;padding:6px 12px;border-radius:999px;background:#fff;color:#0b0b0c;font-size:11px;font-weight:700;letter-spacing:.5px}
+
+/* Botón de compra desactivado */
+.carrito[disabled]{opacity:.45;cursor:not-allowed;pointer-events:none}
