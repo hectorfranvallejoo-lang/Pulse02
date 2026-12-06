@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse Elite Singlet | PULSE</title>
+<meta name="description" content="La Pulse Elite Singlet está diseñada para atletas que buscan el máximo rendimiento en entrenamientos y competiciones. Su tejido ultraligero ofrece una gran">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Pulse Elite Singlet | PULSE">
+<meta property="og:description" content="La Pulse Elite Singlet está diseñada para atletas que buscan el máximo rendimiento en entrenamientos y competiciones. Su tejido ultraligero ofrece una gran">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="galeria.css">
+</head>
+<body>
+<nav class="navbar" aria-label="Principal">
+<a href="index.html" class="logo">PULSE</a>
+<ul class="nav-links"><li><a href="index.html">Inicio</a></li><li><a href="hombre.html" aria-current="page">Hombre</a></li><li><a href="mujer.html">Mujer</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+<a href="cesta.html" class="cart">Cesta <span id="cart-count" class="cart-count" hidden>0</span></a>
+</nav>
+<main class="ficha">
+<h1>Pulse Elite Singlet</h1>
+
+    <div class="galeria visor">
+        <div class="visor-main" tabindex="0" role="button" aria-label="Ampliar imagen">
+            <img src="imagenes/Camiseta-tirantes1.png" alt="Pulse Elite Singlet, vista frontal">
+        </div>
+        <div class="visor-thumbs">
+            <button type="button" class="vt on" aria-pressed="true" aria-label="Vista frontal" data-src="imagenes/Camiseta-tirantes1.png" data-alt="Pulse Elite Singlet, vista frontal"><img src="imagenes/Camiseta-tirantes1.png" alt=""></button>
+            <button type="button" class="vt" aria-pressed="false" aria-label="Modelo en tres vistas" data-src="imagenes/Hombre-tirantes-1-3d.png" data-alt="Pulse Elite Singlet, modelo en tres vistas"><img src="imagenes/Hombre-tirantes-1-3d.png" alt=""></button>
+        </div>
+        <p class="visor-hint">Pulsa la imagen para ampliarla y muévete para ver los detalles.</p>
+    </div>
+
+    <h2>24,99 €</h2>
+
+    <h3>Talla</h3>
+
+    <div class="tallas">
+
+        <input type="radio" id="xs-elite" name="talla">
+        <label for="xs-elite">XS</label>
+
+        <input type="radio" id="s-elite" name="talla">
+        <label for="s-elite">S</label>
+
+        <input type="radio" id="m-elite" name="talla" checked>
+        <label for="m-elite">M</label>
+
+        <input type="radio" id="l-elite" name="talla">
+        <label for="l-elite">L</label>
+
+        <input type="radio" id="xl-elite" name="talla">
+        <label for="xl-elite">XL</label>
+
+    </div>
+
+    <button class="carrito"
+        onclick="agregarCarrito('Pulse Elite Singlet',24.99,'imagenes/Camiseta-tirantes1.png',document.querySelector('input[name=talla]:checked').nextElementSibling.innerHTML)">
+        Añadir a la cesta
+    </button>
+
+    <h3>Características</h3>
+
+    <ul>
+        <li>Ultraligera.</li>
+        <li>Transpirable.</li>
+        <li>Secado rápido.</li>
+        <li>Diseñada para competición.</li>
+    </ul>
+
+    <p>
+        La Pulse Elite Singlet está diseñada para atletas que buscan el máximo rendimiento en entrenamientos y competiciones. Su tejido ultraligero ofrece una gran transpirabilidad y comodidad.
+    </p>
+</main>
+<footer class="footer"><div class="footer-inner">
+<div class="footer-brand"><a href="index.html" class="logo">PULSE</a><p>Donde nace el rendimiento.</p></div>
+<div class="footer-cols">
+<div class="footer-col"><h4>Tienda</h4><a href="hombre.html">Hombre</a><a href="mujer.html">Mujer</a><a href="camisetas.html">Camisetas</a><a href="mallas.html">Mallas</a><a href="pantalones.html">Pantalones</a></div>
+<div class="footer-col"><h4>Ayuda</h4><a href="contacto.html">Contacto</a><a href="condiciones.html">Condiciones y devoluciones</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="aviso-legal.html">Aviso legal</a><a href="#" data-cookie-settings>Configurar cookies</a></div>
+</div></div><p class="footer-copy">© 2026 PULSE. Todos los derechos reservados.</p></footer>
+<script src="galeria.js" defer></script>
+<script src="cookies.js"></script>
+<script src="carrito.js"></script>
+<script type="module" src="sesion.js"></script>
+</body>
+</html>
